@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Coming Soon</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Clean modern font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: #0f0f0f;
+      color: #eaeaea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 600px;
+      padding: 40px;
+      text-align: left;
+    }
+
+    .tag {
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #888;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #aaa;
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .divider {
+      width: 60px;
+      height: 2px;
+      background: #444;
+      margin-bottom: 25px;
+    }
+
+    .footer {
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    .logo {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-bottom: 40px;
+      color: #fff;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+    
+    <div class="logo">YourBrand</div>
+
+    <div class="tag">Under Construction</div>
+
+    <h1>We’re building something better.</h1>
+
+    <div class="divider"></div>
+
+    <p>
+      This website is currently being developed with a focus on clean design,
+      performance, and user experience. Please check back soon.
+    </p>
+
+    <div class="footer">
+      © 2026 YourBrand
+    </div>
+
+  </div>
+
+</body>
+</html>
